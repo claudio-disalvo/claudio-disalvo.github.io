@@ -6,4 +6,4 @@ scholar_userid: G45nSrsAAAAJ
 github_username: Claxl
 linkedin_username: claudiodisalvo1
 # orcid_id: # Uncomment and add your ORCID ID (e.g., 0009-0000-0000-0000)
-# cv_pdf: /assets/rendercv/rendercv_output/Claudio_Di_Salvo_CV.pdf # Uncomment after the first RenderCV GitHub Action run (or point to /assets/pdf/cv.pdf)
+cv_pdf: /assets/rendercv/rendercv_output/Claudio_Di_Salvo_CV.pdf
