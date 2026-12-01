@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page Not Found — Claudio Di Salvo</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("theme");
+          const prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.setAttribute(
+            "data-theme",
+            saved || (prefersDark ? "dark" : "light")
+          );
+        } catch (_) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <main class="container">
+      <div class="not-found">
+        <div class="not-found-code">404</div>
+        <h1 class="hero-title">Page not found</h1>
+        <p class="bio">
+          The page you requested does not exist on this site.
+        </p>
+        <div class="social-row">
+          <a class="pill-btn" href="/">Back to Home</a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
