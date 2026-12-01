@@ -81,7 +81,6 @@ cv:
         start_date: 2025-02
         end_date: present
         highlights:
-          - "Developing **SPRITZ**, a custom hardware accelerator for $$L D L^T$$ decomposition featuring a synchronization-free scheduler on embedded reconfigurable architectures."
           - "Designing runtime HW/SW mechanisms and measurement-driven methodologies to dynamically optimize latency–accuracy–energy trade-offs along mission-aware Pareto frontiers for space workloads."
           - "Developed **ETNA**, a mission-aware HW/SW system for FPGA-accelerated multimodal image registration; improved Quality-Adjusted Cost (latency–accuracy–energy) by up to 12.03× over Pareto-optimal static baselines."
           - "Designed and released [**STAR-Bench**](https://github.com/necst/STAR-Bench), an open-source framework benchmarking image registration across CPU, GPU, and FPGA platforms (published in ACM SIGMETRICS '26)."

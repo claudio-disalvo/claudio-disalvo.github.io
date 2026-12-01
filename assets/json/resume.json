@@ -52,7 +52,6 @@
       "endDate": "",
       "summary": "",
       "highlights": [
-        "Developing SPRITZ, a custom hardware accelerator for LDL^T decomposition featuring a synchronization-free scheduler on embedded reconfigurable architectures.",
         "Designing runtime HW/SW mechanisms and measurement-driven methodologies to dynamically optimize latency-accuracy-energy trade-offs along mission-aware Pareto frontiers for space workloads.",
         "Developed ETNA, a mission-aware HW/SW system for FPGA-accelerated multimodal image registration; improved Quality-Adjusted Cost (latency-accuracy-energy) by up to 12.03x over Pareto-optimal static baselines.",
         "Designed and released STAR-Bench, an open-source framework benchmarking image registration across CPU, GPU, and FPGA platforms (published in ACM SIGMETRICS '26)."
@@ -210,13 +209,6 @@
     }
   ],
   "projects": [
-    {
-      "name": "SPRITZ",
-      "summary": "Custom hardware accelerator for LDL^T decomposition featuring a synchronization-free scheduler on embedded reconfigurable architectures.",
-      "highlights": [],
-      "startDate": "2026-02-01",
-      "endDate": ""
-    },
     {
       "name": "ETNA",
       "summary": "Mission-aware HW/SW system for FPGA-accelerated multimodal image registration on autonomous satellites; improved Quality-Adjusted Cost (latency-accuracy-energy) by up to 12.03x over Pareto-optimal static baselines.",

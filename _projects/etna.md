@@ -2,7 +2,7 @@
 layout: page
 title: ETNA
 description: A reconfigurable HW/SW architecture for robust multimodal image registration on autonomous satellites
-importance: 2
+importance: 1
 category: research
 ---
 
