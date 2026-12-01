@@ -1,0 +1,198 @@
+{
+  "basics": {
+    "name": "Claudio Di Salvo",
+    "label": "Ph.D. Student in Computer Science and Engineering",
+    "image": "",
+    "email": "claudio.disalvo@polimi.it",
+    "url": "https://claudio-disalvo.github.io",
+    "summary": "Ph.D. student in Computer Science and Engineering (XLI Cycle) at NECSTLab, Department of Electronics, Information and Bioengineering (DEIB), Politecnico di Milano. Researching measurement-driven HW/SW co-design of adaptive and reconfigurable architectures for space vision computing, on-board image registration, Earth Observation, and satellite autonomy.",
+    "location": {
+      "address": "Via Ponzio 34/5, Building 20, Floor S, Room 001a",
+      "postalCode": "20133",
+      "city": "Milan",
+      "countryCode": "IT",
+      "region": "Lombardy"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "Claxl",
+        "url": "https://github.com/Claxl"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "claudiodisalvo1",
+        "url": "https://www.linkedin.com/in/claudiodisalvo1"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "G45nSrsAAAAJ",
+        "url": "https://scholar.google.com/citations?user=G45nSrsAAAAJ"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "NECSTLab — Politecnico di Milano (DEIB)",
+      "position": "Ph.D. Researcher",
+      "location": "Milan, Italy",
+      "startDate": "2025-11-01",
+      "endDate": "",
+      "summary": "Researching measurement-driven co-design of adaptive and reconfigurable architectures for satellite on-board vision computing, Earth Observation (EO), and Guidance, Navigation & Control (GNC).",
+      "highlights": [
+        "Designing and benchmarking FPGA and AMD Versal ACAP (AIE-PL) accelerators for space edge computing and image registration.",
+        "Co-developing open-source research benchmarks and hardware accelerators (STAR-Bench, PeterPan)."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Politecnico di Milano",
+      "location": "Milan, Italy",
+      "url": "https://www.polimi.it/",
+      "area": "Computer Science and Engineering (XLI Cycle)",
+      "studyType": "Ph.D.",
+      "startDate": "2025-11-01",
+      "endDate": "",
+      "score": "",
+      "courses": [],
+      "highlights": [
+        "NECSTLab, Department of Electronics, Information and Bioengineering (DEIB).",
+        "Advisors: Davide Conficconi (Advisor), Marco Domenico Santambrogio (Co-Advisor), Cristina Silvano (Tutor)."
+      ]
+    },
+    {
+      "institution": "Politecnico di Milano",
+      "location": "Milan, Italy",
+      "url": "https://www.polimi.it/",
+      "area": "Computer Science and Engineering",
+      "studyType": "M.Sc.",
+      "startDate": "2022-09-01",
+      "endDate": "2025-01-01",
+      "score": "",
+      "courses": [],
+      "highlights": [
+        "Focused on reconfigurable architectures, heterogeneous systems, high-performance computing, and HW/SW co-design."
+      ]
+    },
+    {
+      "institution": "Norwegian University of Science and Technology (NTNU)",
+      "location": "Trondheim, Norway",
+      "url": "https://www.ntnu.edu/",
+      "area": "Computer Science and Engineering",
+      "studyType": "M.Sc. Exchange",
+      "startDate": "2023-08-01",
+      "endDate": "2023-12-31",
+      "score": "",
+      "courses": [],
+      "highlights": []
+    },
+    {
+      "institution": "University of Messina (UNIME)",
+      "location": "Messina, Italy",
+      "url": "https://www.unime.it/",
+      "area": "Electronic and Computer Engineering",
+      "studyType": "B.Sc.",
+      "startDate": "2019-09-01",
+      "endDate": "2022-07-01",
+      "score": "",
+      "courses": [],
+      "highlights": []
+    }
+  ],
+  "publications": [
+    {
+      "name": "Are We Ready to Enable Satellite Autonomy Through on Board Image Registration?",
+      "publisher": "Proceedings of the ACM on Measurement and Analysis of Computing Systems (POMACS) / ACM SIGMETRICS",
+      "releaseDate": "2026-06-01",
+      "url": "https://doi.org/10.1145/3805628",
+      "summary": "Evaluates architectural readiness and HW/SW co-design trade-offs for on-board satellite image registration, introducing STAR-Bench."
+    },
+    {
+      "name": "Adaptive AIE-PL Systems for Efficient End-to-End Pyramidal 3D Image Registration",
+      "publisher": "IEEE 34th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM)",
+      "releaseDate": "2026-05-01",
+      "url": "https://doi.org/10.1109/FCCM68464.2026.00037",
+      "summary": "Introduces PeterPan, a software-programmable AIE-PL accelerator on AMD Versal ACAP for runtime-varying pyramidal 3D image registration."
+    },
+    {
+      "name": "To Infinity and Beyond: A Reconfigurable Architecture for Space Vision Computing",
+      "publisher": "IEEE 34th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM PhD Forum)",
+      "releaseDate": "2026-05-01",
+      "url": "https://doi.org/10.1109/FCCM68464.2026.00081",
+      "summary": "Outlines measurement-driven co-design of adaptive and reconfigurable architectures for space vision computing and satellite autonomy."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Hardware & Reconfigurable Computing",
+      "level": "Advanced",
+      "icon": "fa-solid fa-microchip",
+      "keywords": [
+        "FPGA",
+        "AMD Versal ACAP (AIE-PL)",
+        "HW/SW Co-Design",
+        "VHDL",
+        "HLS",
+        "Partial Reconfiguration",
+        "PYNQ"
+      ]
+    },
+    {
+      "name": "Parallel & Embedded Computing",
+      "level": "Advanced",
+      "icon": "fa-solid fa-code",
+      "keywords": [
+        "C/C++",
+        "Python",
+        "CUDA",
+        "MPI",
+        "Embedded Systems",
+        "Image Processing",
+        "Computer Vision"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Italian",
+      "fluency": "Native speaker",
+      "icon": ""
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent",
+      "icon": ""
+    }
+  ],
+  "interests": [
+    {
+      "name": "Research Areas",
+      "icon": "fa-solid fa-satellite",
+      "keywords": [
+        "Space Vision Computing",
+        "Satellite Autonomy",
+        "Earth Observation",
+        "Guidance Navigation & Control (GNC)",
+        "Multidimensional Optimization",
+        "Adaptive Architectures"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "STAR-Bench",
+      "summary": "Official benchmark suite for evaluating satellite autonomy through on-board image registration (ACM SIGMETRICS / POMACS 2026).",
+      "highlights": ["https://github.com/necst/STAR-Bench"],
+      "startDate": "2025-01-01",
+      "endDate": ""
+    },
+    {
+      "name": "PeterPan",
+      "summary": "Adaptive AIE-PL hardware accelerator for efficient end-to-end pyramidal 3D image registration on AMD Versal ACAP (IEEE FCCM 2026).",
+      "highlights": ["https://github.com/necst/peterpan"],
+      "startDate": "2025-01-01",
+      "endDate": ""
+    }
+  ]
+}

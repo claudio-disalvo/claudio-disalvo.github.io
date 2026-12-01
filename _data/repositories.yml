@@ -1,0 +1,11 @@
+github_users:
+  - Claxl
+
+repo_description_lines_max: 2
+
+github_repos:
+  - necst/STAR-Bench
+  - necst/peterpan
+  - Claxl/Full-and-Partial-Reconfiguration-of-FPGAs-in-IoT-Cloud-architectures
+  - Claxl/Solar-Energy-Production-Forecasting
+  - Claxl/CMPS14toArduino

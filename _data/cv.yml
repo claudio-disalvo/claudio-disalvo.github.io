@@ -1,0 +1,144 @@
+cv:
+  name: Claudio Di Salvo
+  label: Ph.D. Student in Computer Science and Engineering
+  email: claudio.disalvo@polimi.it
+  location: Milan, Italy
+  image: ""
+  summary: Ph.D. student in Computer Science and Engineering (XLI Cycle) at NECSTLab, Department of Electronics, Information and Bioengineering (DEIB), Politecnico di Milano. My research focuses on measurement-driven hardware/software co-design of adaptive and reconfigurable architectures (FPGAs and Versal ACAPs) for space vision computing, on-board image registration, Earth Observation, and satellite autonomy.
+
+  social_networks:
+    - network: GitHub
+      username: Claxl
+    - network: LinkedIn
+      username: claudiodisalvo1
+
+  address:
+    street: Via Ponzio 34/5, Building 20, Floor S, Room 001a
+    city: Milan
+    region: Lombardy
+    postalCode: "20133"
+    countryCode: IT
+
+  sections:
+    Education:
+      - institution: Politecnico di Milano
+        location: Milan, Italy
+        url: https://www.polimi.it/
+        area: Computer Science and Engineering (Information Technology, XLI Cycle)
+        studyType: Ph.D.
+        start_date: 2025-11
+        end_date: present
+        highlights:
+          - "Research group: NECSTLab, Department of Electronics, Information and Bioengineering (DEIB)."
+          - "Advisors: Davide Conficconi (Advisor), Marco Domenico Santambrogio (Co-Advisor), Cristina Silvano (Tutor)."
+          - "Research topic: To Infinity and Beyond — A Reconfigurable Architecture for Space Vision Computing."
+
+      - institution: Politecnico di Milano
+        location: Milan, Italy
+        url: https://www.polimi.it/
+        area: Computer Science and Engineering
+        studyType: M.Sc.
+        start_date: 2022
+        end_date: 2025 # TODO: verify exact graduation month/year
+        highlights:
+          - Focused on reconfigurable architectures, heterogeneous systems, high-performance computing, and HW/SW co-design.
+
+      - institution: Norwegian University of Science and Technology (NTNU)
+        location: Trondheim, Norway
+        url: https://www.ntnu.edu/
+        area: Computer Science and Engineering (M.Sc. Exchange)
+        studyType: Exchange Semester
+        start_date: 2023-08
+        end_date: 2023-12
+
+      - institution: University of Messina (UNIME)
+        location: Messina, Italy
+        url: https://www.unime.it/
+        area: Electronic and Computer Engineering
+        studyType: B.Sc.
+        start_date: 2019
+        end_date: 2022
+
+    Experience:
+      - company: NECSTLab — Politecnico di Milano (DEIB)
+        position: Ph.D. Researcher
+        location: Milan, Italy
+        start_date: 2025-11
+        end_date: present
+        summary: Conducting research on measurement-driven co-design of adaptive and reconfigurable architectures for satellite on-board vision computing, Earth Observation (EO), and Guidance, Navigation & Control (GNC).
+        highlights:
+          - Designing and benchmarking FPGA and AMD Versal ACAP (AIE-PL) accelerators for space edge computing and image registration.
+          - Co-developing open-source research benchmarks and hardware accelerators (STAR-Bench, PeterPan).
+
+    Publications:
+      - title: "Are We Ready to Enable Satellite Autonomy Through on Board Image Registration?"
+        authors:
+          - Claudio Di Salvo
+          - Emanuele Del Sozzo
+          - Giuseppe Sorrentino
+          - Eleonora D'Arnese
+          - Paolo Panicucci
+          - Davide Conficconi
+        publisher: Proceedings of the ACM on Measurement and Analysis of Computing Systems (POMACS) / ACM SIGMETRICS
+        releaseDate: 2026-06-01
+        url: https://doi.org/10.1145/3805628
+        summary: Evaluates architectural readiness and HW/SW co-design trade-offs for on-board satellite image registration, introducing STAR-Bench.
+
+      - title: "Adaptive AIE-PL Systems for Efficient End-to-End Pyramidal 3D Image Registration"
+        authors:
+          - Giuseppe Sorrentino
+          - Paolo Salvatore Galfano
+          - Claudio Di Salvo
+          - Eleonora D'Arnese
+          - Davide Conficconi
+        publisher: IEEE 34th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM)
+        releaseDate: 2026-05-01
+        url: https://doi.org/10.1109/FCCM68464.2026.00037
+        summary: Introduces PeterPan, a software-programmable AIE-PL accelerator on AMD Versal ACAP for runtime-varying pyramidal 3D image registration.
+
+      - title: "To Infinity and Beyond: A Reconfigurable Architecture for Space Vision Computing"
+        authors:
+          - Claudio Di Salvo
+          - Davide Conficconi
+        publisher: IEEE 34th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM PhD Forum)
+        releaseDate: 2026-05-01
+        url: https://doi.org/10.1109/FCCM68464.2026.00081
+        summary: Outlines measurement-driven co-design of adaptive and reconfigurable architectures for space vision computing and satellite autonomy.
+
+    Projects:
+      - name: STAR-Bench
+        summary: Official benchmark suite and implementation for evaluating satellite autonomy through on-board image registration (ACM SIGMETRICS / POMACS 2026).
+        highlights:
+          - "Repository: https://github.com/necst/STAR-Bench"
+        start_date: 2025
+        end_date: present
+
+      - name: PeterPan
+        summary: Adaptive AIE-PL hardware accelerator for efficient end-to-end pyramidal 3D image registration on AMD Versal ACAP (IEEE FCCM 2026).
+        highlights:
+          - "Repository: https://github.com/necst/peterpan"
+        start_date: 2025
+        end_date: present
+
+    Skills:
+      - name: Hardware & Reconfigurable Computing
+        level: Advanced
+        icon: fa-solid fa-microchip
+        keywords: "FPGA, AMD Versal ACAP (AIE-PL), HW/SW Co-Design, VHDL, HLS, Partial Reconfiguration, PYNQ"
+
+      - name: Parallel & Embedded Computing
+        level: Advanced
+        icon: fa-solid fa-code
+        keywords: "C/C++, Python, CUDA, MPI, Embedded Systems, Image Processing, Computer Vision"
+
+    Interests:
+      - name: Research Areas
+        icon: fa-solid fa-satellite
+        keywords: "Space Vision Computing, Satellite Autonomy, Earth Observation, Guidance Navigation & Control (GNC), Multidimensional Optimization, Adaptive Architectures"
+
+    Languages:
+      - name: Italian
+        summary: "Native speaker"
+
+      - name: English
+        summary: "Fluent"
