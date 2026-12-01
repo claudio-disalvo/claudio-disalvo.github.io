@@ -2,7 +2,7 @@
 layout: page
 title: FPGA Reconfiguration in IoT-Cloud
 description: Full and partial reconfiguration of FPGAs in IoT-Cloud architectures (VHDL)
-importance: 3
+importance: 5
 category: hardware
 ---
 

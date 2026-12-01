@@ -2,7 +2,7 @@
 layout: page
 title: STAR-Bench
 description: Benchmarking on-board image registration for satellite autonomy (ACM SIGMETRICS / POMACS 2026)
-importance: 1
+importance: 3
 category: research
 related_publications: true
 ---

@@ -2,7 +2,7 @@
 layout: page
 title: PeterPan
 description: Adaptive AIE–PL accelerator for end-to-end pyramidal 3D image registration (IEEE FCCM 2026)
-importance: 2
+importance: 4
 category: research
 related_publications: true
 ---

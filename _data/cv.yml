@@ -1,6 +1,6 @@
 cv:
   name: Claudio Di Salvo
-  headline: Ph.D. Student in Computer Science and Engineering
+  headline: Ph.D. Student in Information Technology, Computer Engineering
   location: Milan, Italy
   email: claudio.disalvo@polimi.it
   website: https://claudio-disalvo.github.io
@@ -13,119 +13,102 @@ cv:
       username: G45nSrsAAAAJ
 
   sections:
-    Summary:
-      - Ph.D. student in Computer Science and Engineering (XLI Cycle) at NECSTLab, Department of Electronics, Information and Bioengineering (DEIB), Politecnico di Milano. My research focuses on measurement-driven hardware/software co-design of adaptive and reconfigurable architectures (FPGAs and AMD Versal ACAPs) for space vision computing, on-board image registration, Earth Observation, and satellite autonomy.
+    Technical Skills:
+      - label: Programming Languages
+        details: C/C++, Python, Java, ARMv7 assembly, Vitis HLS, CUDA, MPI/OpenMPI, OpenMP
+      - label: Computer Systems
+        details: RISC-V, Embedded FPGAs, Embedded GPUs, HPC FPGAs
+      - label: Tools
+        details: Linux, Git, CAN, GNSS, IMU
 
     Education:
       - institution: Politecnico di Milano
         location: Milan, Italy
-        area: Computer Science and Engineering (Information Technology, XLI Cycle)
+        area: Information Technology, Computer Engineering
         degree: Ph.D.
-        start_date: 2025-11
+        start_date: 2026-02
         end_date: present
         highlights:
-          - "Research group: NECSTLab, Department of Electronics, Information and Bioengineering (DEIB)."
-          - "Advisors: Davide Conficconi (Advisor), Marco Domenico Santambrogio (Co-Advisor), Cristina Silvano (Tutor)."
-          - "Research topic: To Infinity and Beyond — A Reconfigurable Architecture for Space Vision Computing."
+          - "**Research Topic:** Measurement-Driven HW/SW Co-Design of Reconfigurable Architectures for Adaptive Space Computing."
 
       - institution: Politecnico di Milano
         location: Milan, Italy
-        area: Computer Science and Engineering
+        area: Computer Engineering
         degree: M.Sc.
-        start_date: 2022
-        end_date: 2025 # TODO: verify exact graduation month/year
+        start_date: 2022-09
+        end_date: 2025-10
         highlights:
-          - Focused on reconfigurable architectures, heterogeneous systems, high-performance computing, and HW/SW co-design.
+          - "**Thesis:** ETNA – A Reconfigurable HW/SW Architecture for Robust Multimodal Image Registration on Autonomous Satellites."
+          - "**Erasmus:** Norwegian University of Science and Technology (NTNU), Trondheim (Aug – Dec 2023)."
 
-      - institution: Norwegian University of Science and Technology (NTNU)
-        location: Trondheim, Norway
-        area: Computer Science and Engineering (M.Sc. Exchange)
-        degree: Exchange
-        start_date: 2023-08
-        end_date: 2023-12
-
-      - institution: University of Messina (UNIME)
+      - institution: Università degli Studi di Messina
         location: Messina, Italy
-        area: Electronic and Computer Engineering
+        area: Computer Engineering
         degree: B.Sc.
-        start_date: 2019
-        end_date: 2022
-
-    Experience:
-      - company: NECSTLab — Politecnico di Milano (DEIB)
-        position: Ph.D. Researcher
-        location: Milan, Italy
-        start_date: 2025-11
-        end_date: present
-        summary: Conducting research on measurement-driven co-design of adaptive and reconfigurable architectures for satellite on-board vision computing, Earth Observation (EO), and Guidance, Navigation & Control (GNC).
+        start_date: 2019-10
+        end_date: 2022-07
         highlights:
-          - Designing and benchmarking FPGA and AMD Versal ACAP (AIE-PL) accelerators for space edge computing and image registration.
-          - Co-developing open-source research benchmarks and hardware accelerators (STAR-Bench, PeterPan).
+          - "**Thesis:** Implementation of Full and Partial Reconfiguration Mechanisms for FPGAs in IoT–Cloud Architectures."
 
-    Publications:
-      - title: "Are We Ready to Enable Satellite Autonomy Through on Board Image Registration?"
+    Selected Publications:
+      - title: "Are We Ready to Enable Satellite Autonomy Through On-Board Image Registration?"
         authors:
-          - "**Claudio Di Salvo**"
-          - Emanuele Del Sozzo
-          - Giuseppe Sorrentino
-          - Eleonora D'Arnese
-          - Paolo Panicucci
-          - Davide Conficconi
-        journal: Proceedings of the ACM on Measurement and Analysis of Computing Systems (POMACS) / ACM SIGMETRICS
+          - "**C. Di Salvo**"
+          - E. Del Sozzo
+          - G. Sorrentino
+          - E. D'Arnese
+          - P. Panicucci
+          - D. Conficconi
+        journal: Proc. ACM Meas. Anal. Comput. Syst. (SIGMETRICS)
         date: 2026-06
         doi: 10.1145/3805628
-        summary: Evaluates architectural readiness and HW/SW co-design trade-offs for on-board satellite image registration, introducing STAR-Bench.
 
-      - title: "Adaptive AIE-PL Systems for Efficient End-to-End Pyramidal 3D Image Registration"
+      - title: "Adaptive AIE–PL Systems for Efficient End-to-End Pyramidal 3D Image Registration"
         authors:
-          - Giuseppe Sorrentino
-          - Paolo Salvatore Galfano
-          - "**Claudio Di Salvo**"
-          - Eleonora D'Arnese
-          - Davide Conficconi
-        journal: IEEE 34th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM)
+          - G. Sorrentino
+          - P. Galfano
+          - "**C. Di Salvo**"
+          - E. D'Arnese
+          - D. Conficconi
+        journal: IEEE FCCM
         date: 2026-05
         doi: 10.1109/FCCM68464.2026.00037
-        summary: Introduces PeterPan, a software-programmable AIE-PL accelerator on AMD Versal ACAP for runtime-varying pyramidal 3D image registration.
 
-      - title: "To Infinity and Beyond: A Reconfigurable Architecture for Space Vision Computing"
-        authors:
-          - "**Claudio Di Salvo**"
-          - Davide Conficconi
-        journal: IEEE 34th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM PhD Forum)
-        date: 2026-05
-        doi: 10.1109/FCCM68464.2026.00081
-        summary: Outlines measurement-driven co-design of adaptive and reconfigurable architectures for space vision computing and satellite autonomy.
-
-    Projects:
-      - name: STAR-Bench
-        summary: Official benchmark suite and implementation for evaluating satellite autonomy through on-board image registration (ACM SIGMETRICS / POMACS 2026).
-        start_date: 2025
+    Research & Work Experience:
+      - company: NECSTLab, Politecnico di Milano
+        position: Doctoral Researcher (Feb 2026 – Present) & Graduate Research Assistant
+        location: Milan, Italy
+        start_date: 2025-02
         end_date: present
         highlights:
-          - "Repository: [github.com/necst/STAR-Bench](https://github.com/necst/STAR-Bench)"
+          - "Developing **SPRITZ**, a custom hardware accelerator for $$L D L^T$$ decomposition featuring a synchronization-free scheduler on embedded reconfigurable architectures."
+          - "Designing runtime HW/SW mechanisms and measurement-driven methodologies to dynamically optimize latency–accuracy–energy trade-offs along mission-aware Pareto frontiers for space workloads."
+          - "Developed **ETNA**, a mission-aware HW/SW system for FPGA-accelerated multimodal image registration; improved Quality-Adjusted Cost (latency–accuracy–energy) by up to 12.03× over Pareto-optimal static baselines."
+          - "Designed and released [**STAR-Bench**](https://github.com/necst/STAR-Bench), an open-source framework benchmarking image registration across CPU, GPU, and FPGA platforms (published in ACM SIGMETRICS '26)."
 
-      - name: PeterPan
-        summary: Adaptive AIE-PL hardware accelerator for efficient end-to-end pyramidal 3D image registration on AMD Versal ACAP (IEEE FCCM 2026).
-        start_date: 2025
+      - company: Norwegian University of Science and Technology (NTNU)
+        position: Visiting Graduate Student – High-Performance Computing & ML Projects
+        location: Trondheim, Norway
+        start_date: 2023-08
+        end_date: 2023-12
+        highlights:
+          - "Implemented a parallel finite-difference 2D heat PDE solver using CUDA, MPI, OpenMP, and Pthreads, and developed a team-based solar-energy forecasting ML pipeline ([Solar-Energy-Production-Forecasting](https://github.com/Claxl/Solar-Energy-Production-Forecasting))."
+
+      - company: Stretto in Carena (Student Engineering Team)
+        position: Deputy Lead, Electronics Department & Firmware Developer
+        location: Messina, Italy
+        start_date: 2019-10
+        end_date: 2022-07
+        highlights:
+          - "Coordinated a 4-person electronics team, improving data-acquisition bus utilization and low-latency telemetry."
+          - "Engineered real-time embedded pipelines, including an IMU data acquisition system ([CMPS14toArduino](https://github.com/Claxl/CMPS14toArduino)), u-blox GNSS receiver firmware, and a CAN-based interface on a RISC-V microprocessor."
+
+    Teaching & Academic Mentoring:
+      - company: Politecnico di Milano
+        position: Teaching Assistant & Student Advisor
+        location: Milan, Italy
+        start_date: 2026-02
         end_date: present
         highlights:
-          - "Repository: [github.com/necst/peterpan](https://github.com/necst/peterpan)"
-
-    Skills:
-      - label: Hardware & Reconfigurable Computing
-        details: FPGA, AMD Versal ACAP (AIE-PL), HW/SW Co-Design, VHDL, HLS, Partial Reconfiguration, PYNQ
-
-      - label: Parallel & Embedded Computing
-        details: C/C++, Python, CUDA, MPI, Embedded Systems, Image Processing, Computer Vision
-
-    Interests:
-      - label: Research Areas
-        details: Space Vision Computing, Satellite Autonomy, Earth Observation, Guidance Navigation & Control (GNC), Multidimensional Optimization, Adaptive Architectures
-
-    Languages:
-      - label: Italian
-        details: Native speaker
-
-      - label: English
-        details: Fluent
+          - "**Student Supervision:** Co-advising 1 MSc thesis student and mentoring 2 project students at NECSTLab on FPGA hardware acceleration and microarchitecture optimization."
+          - "**Teaching Assistant:** Leading lab sessions for the *Software Engineering* course (200+ BSc students)."
