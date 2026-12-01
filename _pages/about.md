@@ -6,7 +6,7 @@ subtitle: Ph.D. Student in Information Technology (Computer Engineering) · <a h
 
 profile:
   align: right
-  # image: prof_pic.jpg # Add your portrait to assets/img/prof_pic.jpg and uncomment this line
+  image: prof_pic.jpg
   image_circular: false # set to true to crop the portrait into a circle
   more_info: >
     <p>NECSTLab — DEIB, Politecnico di Milano</p>
