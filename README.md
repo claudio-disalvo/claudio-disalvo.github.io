@@ -20,7 +20,7 @@ Source repository for [claudio-disalvo.github.io](https://claudio-disalvo.github
 
 - **`deploy.yml`**: automatically builds and publishes the site to the `gh-pages` branch on every push to `main`.
 - **`render-cv.yml`**: automatically compiles `_data/cv.yml` into `assets/rendercv/rendercv_output/Claudio_Di_Salvo_CV.pdf` whenever `_data/cv.yml` changes.
-- **`update-citations.yml`**: refreshes `_data/citations.yml` from Google Scholar (`G45nSrsAAAAJ`) three times a week.
+- **`update-citations.yml`**: refreshes `_data/citations.yml` from Google Scholar (`M7kQg2UAAAAJ`) three times a week.
 
 ## Publishing Updates
 
