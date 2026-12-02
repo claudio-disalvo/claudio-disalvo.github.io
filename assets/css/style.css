@@ -85,7 +85,7 @@ button:focus-visible {
 }
 
 .nav-inner {
-  max-width: 780px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 0.85rem 1.25rem;
   display: flex;
@@ -165,15 +165,15 @@ button:focus-visible {
 }
 
 .container {
-  max-width: 780px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 2.75rem 1.25rem 5rem;
 }
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 196px;
-  gap: 2.25rem;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 2.75rem;
   align-items: start;
 }
 
